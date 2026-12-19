@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm a full stack developer from Mexico with 3+ years building complete systems end to end: database, API, interface, deployment and infrastructure. I currently build platforms for city and state governments that operators and citizens use every day, with AI, telephony, maps and e-signature integrations.
+I'm a full stack developer from Mexico with 3+ years building complete systems end to end: database, API, interface, deployment and infrastructure. I currently build platforms for city and state governments that operators and citizens use every day, with databases of over a million records, with AI, telephony, maps and e-signature integrations.
 
 - 10+ systems in production for city governments, social services offices and private companies
 - B.Eng. in Information Technology, Polytechnic University of Tlaxcala
@@ -70,7 +70,7 @@ I'm a full stack developer from Mexico with 3+ years building complete systems e
 
 **Desarrollador Full Stack · Tlaxcala, México · Disponible para trabajo remoto**
 
-Soy desarrollador full stack con más de 3 años construyendo sistemas completos: base de datos, API, interfaz, despliegue e infraestructura. Hoy desarrollo plataformas para gobiernos municipales y estatales que usan a diario operadores y ciudadanos, con IA, telefonía, mapas y firma electrónica.
+Soy desarrollador full stack con más de 3 años construyendo sistemas completos: base de datos, API, interfaz, despliegue e infraestructura. Hoy desarrollo plataformas para gobiernos municipales y estatales que usan a diario operadores y ciudadanos, con bases de más de un millón de registros, con IA, telefonía, mapas y firma electrónica.
 
 - Más de 10 sistemas en producción para municipios, oficinas DIF y empresas privadas
 - Ingeniero en Tecnologías de la Información, Universidad Politécnica de Tlaxcala
@@ -82,8 +82,8 @@ Soy desarrollador full stack con más de 3 años construyendo sistemas completos
 | Proyecto | Qué hace | Stack |
 | --- | --- | --- |
 | Conmutador telefónico con IA | Atiende llamadas ciudadanas, encuentra la dependencia correcta entre 18 con RAG y transfiere en tiempo real. Panel de operadores, 5 roles y encuestas | Django, Twilio, GPT-4o-mini, pgvector, React |
-| Plataforma de análisis territorial | Mapas por municipio y sección con más de 50,000 puntos, Censo 2020 (166 indicadores), informes en PDF, roles y asistente con IA | NestJS, PostGIS, MapLibre GL, React |
-| Tablero de programas sociales | Reemplazó un sistema en PHP; 219,153 beneficiarios georreferenciados y asignados a su sección; modo offline | Next.js, FastAPI, PostgreSQL, Redis |
+| Plataforma de análisis territorial | Más de 1.2 millones de beneficiarios georreferenciados de una base de más de 2.3 millones de registros, 152,149 beneficiarios y 173,335 apoyos propios, resultados electorales oficiales 2024, lista nominal y Censo 2020 por sección, con asistente con IA | NestJS, PostGIS, MapLibre GL, React |
+| Tablero de programas sociales | Reemplazó un sistema en PHP; geocodificador propio a nivel calle con 81,761 puntos del INEGI: 219,153 registros pasaron de 457 a 192,704 coordenadas únicas, cada uno asignado a su sección; modo offline | Next.js, FastAPI, PostgreSQL, Redis |
 | Almacén e inventario | Donativos con escaneo QR desde la cámara, alertas de caducidad, indicadores y 3 roles | NestJS, Prisma, PostgreSQL, React 19 |
 | Enrutador inteligente de IA | Elige el mejor proveedor de IA para texto, imagen o video (web, Android e iOS) | Node.js, Prisma, PostgreSQL |
 | Integración de firma electrónica | Flujo completo de firma en 4 pasos por API, validado de punta a punta y desplegado en la nube | NestJS, React |
