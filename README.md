@@ -27,7 +27,7 @@ I'm a full stack developer from Mexico with 3+ years building complete systems e
 </p>
 <p align="center">
   <img src="assets/project-ai-router.svg" width="400" alt="AI Model Router" />
-  <a href="https://vendara-pos.vercel.app"><img src="assets/project-vendara-pos.svg" width="400" alt="Vendara POS" /></a>
+  <img src="assets/project-e-signature.svg" width="400" alt="E-Signature Integration" />
 </p>
 
 <p align="center"><sub>Most of these are client systems kept in private repositories.</sub></p>
@@ -62,8 +62,6 @@ I'm a full stack developer from Mexico with 3+ years building complete systems e
 
 <p>
   <a href="mailto:vicrosa1990@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me" /></a>
-  &nbsp;
-  <a href="https://vendara-pos.vercel.app"><img src="assets/btn-demo.svg" height="44" alt="Live demo: Vendara POS" /></a>
 </p>
 
 ---
@@ -88,7 +86,7 @@ Soy desarrollador full stack con más de 3 años construyendo sistemas completos
 | Tablero de programas sociales | Reemplazó un sistema en PHP; 219,153 beneficiarios georreferenciados y asignados a su sección; modo offline | Next.js, FastAPI, PostgreSQL, Redis |
 | Almacén e inventario | Donativos con escaneo QR desde la cámara, alertas de caducidad, indicadores y 3 roles | NestJS, Prisma, PostgreSQL, React 19 |
 | Enrutador inteligente de IA | Elige el mejor proveedor de IA para texto, imagen o video (web, Android e iOS) | Node.js, Prisma, PostgreSQL |
-| [Vendara POS](https://vendara-pos.vercel.app) | Punto de venta multisucursal instalable, tickets térmicos, traspasos, cortes y reportes | Next.js, Supabase, PWA |
+| Integración de firma electrónica | Flujo completo de firma en 4 pasos por API, validado de punta a punta y desplegado en la nube | NestJS, React |
 
 ### Cómo trabajo
 
@@ -99,4 +97,4 @@ Soy desarrollador full stack con más de 3 años construyendo sistemas completos
 
 ### Contacto
 
-[vicrosa1990@gmail.com](mailto:vicrosa1990@gmail.com) · [Demo de Vendara POS](https://vendara-pos.vercel.app)
+[vicrosa1990@gmail.com](mailto:vicrosa1990@gmail.com)
