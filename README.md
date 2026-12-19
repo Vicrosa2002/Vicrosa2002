@@ -1,179 +1,102 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:2563eb&height=220&section=header&text=Vic%20Rodr%C3%ADguez&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desarrollador%20Full-Stack&descSize=20&descAlignY=58" width="100%" alt="Header" />
+  <img src="assets/header.svg" width="720" alt="José Víctor Rodríguez, Full Stack Developer, open to remote work" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%C2%B7+Remote;IA+y+voz+en+sistemas+en+producci%C3%B3n;Plataformas+geoespaciales+con+PostGIS;De+la+base+de+datos+al+servidor" alt="Typing SVG" />
-  </a>
+  <b>English</b> · <a href="#español">Español</a>
 </p>
 
+## About me
+
+I'm a full stack developer from Mexico with 3+ years building complete systems end to end: database, API, interface, deployment and infrastructure. I currently build platforms for city and state governments that operators and citizens use every day, with AI, telephony, maps and e-signature integrations.
+
+- 10+ systems in production for city governments, social services offices and private companies
+- B.Eng. in Information Technology, Polytechnic University of Tlaxcala
+- Remote and autonomous, with continuous delivery and clear technical documentation
+- **Open to remote roles and freelance projects**
+
+## Featured work
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vicrosa2002&label=Visitas&color=2563eb&style=for-the-badge" alt="Visitas" />
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-M%C3%A9xico-0f172a?style=for-the-badge" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Enfoque-Full--Stack-2563eb?style=for-the-badge" alt="Enfoque" />
-  <img src="https://img.shields.io/badge/Disponible-Trabajo_remoto-16a34a?style=for-the-badge" alt="Disponible para trabajo remoto" />
+  <img src="assets/project-ai-switchboard.svg" width="400" alt="AI Phone Switchboard" />
+  <img src="assets/project-territorial-analytics.svg" width="400" alt="Territorial Analytics Platform" />
+</p>
+<p align="center">
+  <img src="assets/project-social-programs.svg" width="400" alt="Social Programs Dashboard" />
+  <img src="assets/project-inventory.svg" width="400" alt="Warehouse and Inventory" />
+</p>
+<p align="center">
+  <img src="assets/project-ai-router.svg" width="400" alt="AI Model Router" />
+  <a href="https://vendara-pos.vercel.app"><img src="assets/project-vendara-pos.svg" width="400" alt="Vendara POS" /></a>
+</p>
+
+<p align="center"><sub>Most of these are client systems kept in private repositories.</sub></p>
+
+## Tech stack
+
+<p align="center">
+  <img src="assets/stack.svg" width="520" alt="Tech stack: React, Next.js, TypeScript, NestJS, Django, FastAPI, PostgreSQL, PostGIS, Prisma, Redis, OpenAI, Twilio, MapLibre GL, Docker, GitHub Actions, DigitalOcean" />
+</p>
+
+## Certifications
+
+| Certificate | Issuer | Year | |
+| --- | --- | --- | --- |
+| UX Design Professional Certificate | Google · Coursera | 2026 | [Verify](https://coursera.org/verify/professional-cert/4JU185XR7T1B) |
+| Advanced Data Analytics Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/FI3ZQ6JDEZDD) |
+| Business Intelligence Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/285SGUHN9A7V) |
+| Cybersecurity Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/RXY8CKAQFM48) |
+| IT Support Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/ZS1BTK4PKHX1) |
+| Azure Fundamentals | Microsoft | 2023 | |
+| Scrum Fundamentals Certified | SCRUMstudy | 2024 | |
+| Data Analytics Essentials · Introduction to Cybersecurity | Cisco | 2024 · 2023 | |
+
+## How I work
+
+- I ship complete, tested systems, from the database to the server
+- I design for non-technical users: clear screens, role-based permissions and simple messages
+- I document what I build so other teams can maintain it
+- I check security, privacy, accessibility and SEO before every release
+
+## Contact
+
+<p>
+  <a href="mailto:vicrosa1990@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me" /></a>
+  &nbsp;
+  <a href="https://vendara-pos.vercel.app"><img src="assets/btn-demo.svg" height="44" alt="Live demo: Vendara POS" /></a>
 </p>
 
 ---
 
-## Sobre mí
+## Español
 
-Soy José Víctor Rodríguez Santiago, desarrollador full stack con más de 3 años construyendo sistemas completos: base de datos, API, interfaz, despliegue e infraestructura. Ingeniero en Tecnologías de la Información por la Universidad Politécnica de Tlaxcala. Hoy desarrollo plataformas para gobiernos municipales y estatales que usan a diario operadores y ciudadanos, con IA, telefonía, mapas y firma electrónica.
+**Desarrollador Full Stack · Tlaxcala, México · Disponible para trabajo remoto**
+
+Soy desarrollador full stack con más de 3 años construyendo sistemas completos: base de datos, API, interfaz, despliegue e infraestructura. Hoy desarrollo plataformas para gobiernos municipales y estatales que usan a diario operadores y ciudadanos, con IA, telefonía, mapas y firma electrónica.
 
 - Más de 10 sistemas en producción para municipios, oficinas DIF y empresas privadas
-- Trabajo de forma remota y autónoma, con entregas continuas y documentación técnica
-- **Disponible para nuevos proyectos y posiciones remotas**
+- Ingeniero en Tecnologías de la Información, Universidad Politécnica de Tlaxcala
+- Trabajo remoto y autónomo, con entregas continuas y documentación técnica
+- **Disponible para posiciones remotas y proyectos freelance**
 
-> **English:** Full stack developer (React, Next.js, NestJS, Django, FastAPI, PostgreSQL/PostGIS) with 3+ years shipping production systems for government and private clients: AI phone switchboards, geospatial analytics platforms, inventory and POS systems. Open to remote roles.
-
-## Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Qué hace | Stack |
 | --- | --- | --- |
-| Conmutador municipal con IA | Atiende llamadas ciudadanas, detecta la dependencia correcta con RAG entre 18 dependencias y transfiere en tiempo real. Panel de operadores por WebSocket, 5 roles y encuestas | Django, Channels, Celery, React 19, Twilio, GPT-4o-mini, Deepgram, ElevenLabs, pgvector |
-| Plataforma de análisis territorial | Mapas por municipio y sección, más de 50,000 puntos, Censo 2020 por sección (166 indicadores), informes en PDF, roles y asistente con IA | NestJS, Prisma, PostGIS, React, MapLibre GL, Material 3 |
-| Tablero de programas sociales | Reemplazó un sistema PHP; padrón de 219,153 beneficiarios georreferenciados y asignados a su sección con PostGIS; modo offline | Next.js, FastAPI, PostgreSQL, Redis |
-| Almacén e inventario DIF | Donativos con QR desde la cámara, alertas de caducidad, indicadores y 3 roles | NestJS 11, Prisma, PostgreSQL, React 19 |
-| Firma electrónica | Flujo completo de firma en 4 pasos por API, validado de punta a punta | NestJS, React |
+| Conmutador telefónico con IA | Atiende llamadas ciudadanas, encuentra la dependencia correcta entre 18 con RAG y transfiere en tiempo real. Panel de operadores, 5 roles y encuestas | Django, Twilio, GPT-4o-mini, pgvector, React |
+| Plataforma de análisis territorial | Mapas por municipio y sección con más de 50,000 puntos, Censo 2020 (166 indicadores), informes en PDF, roles y asistente con IA | NestJS, PostGIS, MapLibre GL, React |
+| Tablero de programas sociales | Reemplazó un sistema en PHP; 219,153 beneficiarios georreferenciados y asignados a su sección; modo offline | Next.js, FastAPI, PostgreSQL, Redis |
+| Almacén e inventario | Donativos con escaneo QR desde la cámara, alertas de caducidad, indicadores y 3 roles | NestJS, Prisma, PostgreSQL, React 19 |
 | Enrutador inteligente de IA | Elige el mejor proveedor de IA para texto, imagen o video (web, Android e iOS) | Node.js, Prisma, PostgreSQL |
 | [Vendara POS](https://vendara-pos.vercel.app) | Punto de venta multisucursal instalable, tickets térmicos, traspasos, cortes y reportes | Next.js, Supabase, PWA |
 
-<sub>La mayoría son sistemas de clientes en repositorios privados.</sub>
+### Cómo trabajo
 
-## Lo que construyo
+- Entrego sistemas completos y probados, de la base de datos al servidor
+- Diseño para usuarios no técnicos: pantallas claras, permisos por rol y mensajes simples
+- Documento lo que construyo para que otros equipos le den seguimiento
+- Reviso seguridad, privacidad, accesibilidad y SEO antes de cada publicación
 
-| Tipo de sistema | Qué incluye |
-| --- | --- |
-| Gestión institucional | Control de inventarios, padrones, expedientes, roles y reportes para dependencias públicas |
-| Plataformas geoespaciales | Mapas interactivos con capas, secciones y municipios, carga de datos desde Excel y análisis espacial |
-| Centros de atención con IA | Telefonía, transcripción de voz, base de conocimiento con búsqueda semántica y respuestas asistidas |
-| Puntos de venta offline-first | Operación sin internet, sincronización automática, multi-sucursal e impresión de tickets |
-| Comunicación masiva | Campañas de llamadas y mensajes con seguimiento de estados en tiempo real |
-| Integraciones | Firma electrónica, pasarelas de pago, servicios de terceros vía API |
+### Contacto
 
-## Stack
-
-### Lenguajes
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-
-### Diseño
-<p>
-  <img src="https://img.shields.io/badge/Material_Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material Design" />
-  <img src="https://img.shields.io/badge/Material_You-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material You" />
-  <img src="https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
-  <img src="https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white" alt="Google Fonts" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
-  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge" alt="PWA" />
-</p>
-
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-### Bases de datos
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge" alt="PostGIS" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Dexie.js-1F2937?style=for-the-badge" alt="Dexie.js" />
-</p>
-
-### Geoespacial
-<p>
-  <img src="https://img.shields.io/badge/MapLibre_GL-396CB2?style=for-the-badge" alt="MapLibre GL" />
-  <img src="https://img.shields.io/badge/GDAL-5CAA3C?style=for-the-badge" alt="GDAL" />
-  <img src="https://img.shields.io/badge/Shapefile-4B5563?style=for-the-badge" alt="Shapefile" />
-</p>
-
-### IA, voz y comunicaciones
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge" alt="ElevenLabs" />
-  <img src="https://img.shields.io/badge/Deepgram-13EF93?style=for-the-badge&logoColor=black" alt="Deepgram" />
-  <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
-</p>
-
-### Infraestructura y despliegue
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-</p>
-
-### Calidad y herramientas
-<p>
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## Certificaciones
-
-- **Google UX Design**, certificado profesional · 2026 · [verificar](https://coursera.org/verify/professional-cert/4JU185XR7T1B)
-- **Google Advanced Data Analytics**, certificado profesional · 2024 · [verificar](https://coursera.org/verify/professional-cert/FI3ZQ6JDEZDD)
-- **Google Business Intelligence**, certificado profesional · 2024 · [verificar](https://coursera.org/verify/professional-cert/285SGUHN9A7V)
-- **Google Ciberseguridad**, certificado profesional · 2024 · [verificar](https://coursera.org/verify/professional-cert/RXY8CKAQFM48)
-- **Google Soporte de TI**, certificado profesional · 2024 · [verificar](https://coursera.org/verify/professional-cert/ZS1BTK4PKHX1)
-- **Microsoft Certified: Azure Fundamentals** · 2023
-- **Scrum Fundamentals Certified** (SCRUMstudy) · 2024
-- **Cisco** Data Analytics Essentials · 2024 · Introduction to Cybersecurity · 2023
-
-## Cómo trabajo
-
-- Entrego sistemas completos y probados, con pruebas automatizadas en backend y frontend
-- Diseño pensando en usuarios no técnicos: interfaces claras, permisos por rol y mensajes simples
-- Documento lo que construyo para que otras personas puedan darle seguimiento
-- Cuido la seguridad y el cumplimiento antes de publicar: HTTPS, privacidad, accesibilidad y SEO
-
-## Intereses
-
-- Inteligencia artificial aplicada a problemas reales
-- Mapas y visualización de datos geoespaciales
-- Automatización de procesos y comunicación con usuarios
-- Arquitectura de software y buenas prácticas
-
-## Conecta conmigo
-
-<p>
-  <a href="mailto:vicrosa1990@gmail.com"><img src="https://img.shields.io/badge/Correo-vicrosa1990%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
-  <a href="https://vendara-pos.vercel.app"><img src="https://img.shields.io/badge/Demo-Vendara_POS-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vendara POS" /></a>
-  <a href="https://github.com/Vicrosa2002"><img src="https://img.shields.io/badge/GitHub-Vicrosa2002-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1d4ed8,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
-</p>
+[vicrosa1990@gmail.com](mailto:vicrosa1990@gmail.com) · [Demo de Vendara POS](https://vendara-pos.vercel.app)
