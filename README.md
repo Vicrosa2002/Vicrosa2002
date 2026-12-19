@@ -159,33 +159,6 @@ Soy José Víctor Rodríguez Santiago, desarrollador full stack con más de 3 a�
 - Documento lo que construyo para que otras personas puedan darle seguimiento
 - Cuido la seguridad y el cumplimiento antes de publicar: HTTPS, privacidad, accesibilidad y SEO
 
-## Estadísticas de GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Vicrosa2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Vicrosa2002&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true" alt="Estadísticas de GitHub" height="170" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicrosa2002&layout=compact&theme=tokyonight&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicrosa2002&layout=compact&theme=default&hide_border=true" alt="Lenguajes principales" height="170" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Vicrosa2002&theme=tokyonight&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=Vicrosa2002&theme=default&hide_border=true" alt="Racha de contribuciones" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Vicrosa2002&theme=tokyo-night&hide_border=true&area=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vicrosa2002&theme=github-compact&hide_border=true&area=true" alt="Gráfica de actividad" />
-  </picture>
-</p>
-
 ## Intereses
 
 - Inteligencia artificial aplicada a problemas reales
