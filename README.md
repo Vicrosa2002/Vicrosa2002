@@ -47,7 +47,6 @@ I'm a full stack developer from Mexico with 3+ years building complete systems e
 | Business Intelligence Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/285SGUHN9A7V) |
 | Cybersecurity Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/RXY8CKAQFM48) |
 | IT Support Professional Certificate | Google · Coursera | 2024 | [Verify](https://coursera.org/verify/professional-cert/ZS1BTK4PKHX1) |
-| Azure Fundamentals | Microsoft | 2023 | |
 | Scrum Fundamentals Certified | SCRUMstudy | 2024 | |
 | Data Analytics Essentials · Introduction to Cybersecurity | Cisco | 2024 · 2023 | |
 
