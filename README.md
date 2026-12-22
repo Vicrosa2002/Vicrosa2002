@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="#español">Español</a>
+  <b>English</b> · <a href="#español">Español</a> · <a href="https://vicrosa.site"><b>Live demos: vicrosa.site</b></a>
 </p>
 
 ## About me
@@ -61,7 +61,7 @@ Full stack developer from Mexico with 3+ years building complete systems end to 
 | School Map | Maintenance of a map of 325 schools, interventions and citizen reports | Next.js, Prisma, PostgreSQL |
 | News Website | Domain, DNS, theme and structure for a news magazine site | WordPress |
 
-<p align="center"><sub>Most of these are client systems kept in private repositories. Demos available on request.</sub></p>
+<p align="center"><sub>Most of these are client systems kept in private repositories. Interactive demos with fake data at <a href="https://vicrosa.site">vicrosa.site</a>.</sub></p>
 
 ## Experience
 
@@ -130,6 +130,7 @@ Printer and computer repair, diagnostics and hardware, OS formatting and softwar
 
 <p>
   <a href="mailto:vicrosa1990@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me" /></a>
+  <a href="https://vicrosa.site"><img src="assets/btn-demos.svg" height="44" alt="Live demos" /></a>
 </p>
 
 Spanish (native) · English (advanced technical reading, intermediate conversation) · Tlaxcala, Mexico (UTC−6)
@@ -186,4 +187,4 @@ Los 5 certificados profesionales de Google (UX Design, Advanced Data Analytics, 
 
 ### Contacto
 
-[vicrosa1990@gmail.com](mailto:vicrosa1990@gmail.com)
+[vicrosa1990@gmail.com](mailto:vicrosa1990@gmail.com) · Demos en vivo: [vicrosa.site](https://vicrosa.site)
